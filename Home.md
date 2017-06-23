@@ -13,6 +13,7 @@
 ## Programming 
 #### [Week 1: DSI Outcomes Intro](https://git.generalassemb.ly/dsi-plus/DSI-PLUS-OUTCOMES/wiki/Week-1:-Intro-to-Outcomes)
 #### Week 2: No Programming due to 4th of July
+<!--- 
 #### [Week 3: Job Search Foundations + Market Landscape](https://git.generalassemb.ly/dsi-plus/DSI-PLUS-OUTCOMES/wiki/Week-2:-Job-Search-Foundations-Market-Landscape)
 #### [Week 4: Info Interviews + Mentorships](https://git.generalassemb.ly/dsi-plus/DSI-PLUS-OUTCOMES/wiki/Week-4:-Informational-Interviews---Mentorship)
 #### [Week 5: LinkedIn + Resumes](https://git.generalassemb.ly/dsi-plus/DSI-PLUS-OUTCOMES/wiki/Week-5:-LinkedIn-and-Resumes)
@@ -26,3 +27,5 @@
 #### [Week 12/13: Life After DSI](https://git.generalassemb.ly/dsi-plus/DSI-PLUS-OUTCOMES/wiki/Week-11:-Life-After-DSI)
 =======
 Welcome to the outcomes wiki!
+
+--->
