@@ -9,7 +9,7 @@
 ## Communication
 #### [Communicating with Outcomes](https://github.com/sf-wdi-39/outcomes/wiki/Communicating-with-Outcomes)
 ## Resources
-#### [Resources + One Pagers](https://github.com/sf-wdi-39/outcomes/wiki/DSI-Resources-and-One-Pagers)
+#### [Resources + One Pagers](https://github.com/sf-wdi-39/outcomes/wiki/WDI-Resources-and-One-Pagers)
 ## Programming 
 #### [Week 1: WDI Outcomes Intro](https://github.com/sf-wdi-39/outcomes/wiki/Week-1:-Intro-to-Outcomes)
 #### Week 2: No Programming due to 4th of July
