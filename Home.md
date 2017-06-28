@@ -4,7 +4,7 @@
 #### [Meet your Outcomes Team](https://github.com/sf-wdi-39/outcomes/wiki/Welcome-to-Outcomes!)
 #### [Outcomes Attendance](https://github.com/sf-wdi-39/outcomes/wiki/Outcomes-Attendance)
 #### [Outcomes Homework](https://github.com/sf-wdi-39/outcomes/wiki/Homework)
-#### [Schedule for Outcomes Programming]() 
+#### [Schedule for Outcomes Programming](https://github.com/sf-wdi-39/outcomes/wiki/WDI-39-OUTCOMES-SCHEDULE) 
 #### [Office Hours](https://github.com/sf-wdi-39/outcomes/wiki/Office-Hours) 
 ## Communication
 #### [Communicating with Outcomes](https://github.com/sf-wdi-39/outcomes/wiki/Communicating-with-Outcomes)
