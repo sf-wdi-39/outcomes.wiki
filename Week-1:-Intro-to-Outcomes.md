@@ -17,7 +17,7 @@
 * Structure of Post-Course Outcomes  
 
 
-[You can access the deck for this presentation here](https://drive.google.com/drive/u/0/folders/0B0064c2S1aVMZE1aT3FJTWQ2c3c) 
+[You can access the deck for this presentation here](https://drive.google.com/drive/u/0/folders/0B0064c2S1aVMaHdFUDYteTQxMzQ) 
 
 Here at GA we pride ourselves on innovation and approaching things in a unique and exciting way. This is no different when approaching career development and the process towards achieving outcomes success. 
 
@@ -41,7 +41,7 @@ Our vision is put into action through programs and activities that foster profes
 * Portfolio (with two projects)
 
 ## Homework
-Homework due next Monday at 6 pm [Vision Statment + Strengths/Blindspots + Growth Mindset Video] (https://docs.google.com/forms/d/e/1FAIpQLScir9WM0RygQ8cjwQPQEWEyxLpV8A4SuUW2W0D9SXUvWxuvfA/viewform). By completing the worksheet you have submitted your homework this week.
+Homework due Monday, July 10th at 6 pm [Vision Statment + Strengths/Blindspots + Growth Mindset Video] (https://docs.google.com/forms/d/e/1FAIpQLSds9YMAKzTsqrd5O1CPAtsnRWW9bRSWhBs3FBZYym4ABxgS2g/viewform). By completing the worksheet you have submitted your homework this week.
 
 
 
