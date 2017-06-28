@@ -23,14 +23,13 @@ Here at GA we pride ourselves on innovation and approaching things in a unique a
 
 I ask that you approach this journey with an open and growth mindset and allow for a new way of tackling the proverbial job search. This is anything but traditional!
 
-
 ## Our Mission:
 
 Outcomes is committed to the job preparation of our students and alumni through relevant and meaningful professional development opportunities.
 
 ## Our Vision:
 
-Our vision is put into action through programs and activities that foster professional stewardship to prepare, empower and motivate students to achieve career excellence and success.
+Our vision is put into action through programs and activities that foster professional stewardship to prepare, empower and motivate students to achieve career excellence and success
 
 ## In order to receive outcomes support you must: 
 * Graduate from your course
