@@ -1,13 +1,8 @@
-## Where should I be by now? 
-
 ## Learning Objectives:
 
 * Define + understand the importance of the job search foundations
 
-* Define tools + resources to get immersed into the data science space 
-
-* Get to ask industry professionals questions related to their roles, backgrounds and what got them into the data field
-
+* Define tools + resources to get immersed into the web dev space 
 
 ## Agenda:
 
@@ -19,33 +14,44 @@
 
 * Networking 
 
+[Web Developer Roadmap](https://github.com/kamranahmedse/developer-roadmap)
 
-[You can access the deck for this presentation here](https://drive.google.com/drive/u/0/folders/0B0064c2S1aVMZE1aT3FJTWQ2c3c) 
+You can access the deck for this presentation [here](https://drive.google.com/drive/u/0/folders/0B0064c2S1aVMZE1aT3FJTWQ2c3c) 
 
-[You can access all the resources specific to this lesson here]
-(https://drive.google.com/drive/u/0/folders/0B0064c2S1aVMekJVeVFFdXJZYlE)
+You can access all the resources specific to this lesson [here](https://drive.google.com/drive/u/0/folders/0B0064c2S1aVMekJVeVFFdXJZYlE)
 
-## Blogs to Check Out
-* []()
-* []()
-* []()
-* []()
+## Podcasts/Blogs to Check Out
+* [How I Built This](http://www.npr.org/podcasts/510313/how-i-built-this)
+* [Startup Podcast](https://gimletmedia.com/startup/)
+* [Away From The Keyboard](http://awayfromthekeyboard.com/)
+* [Code Newbie](http://www.codenewbie.org/)
+* [Flash Forward Podcast](https://www.flashforwardpod.com/)
+* [A List Apart](https://alistapart.com/)
+* [Tuts Plus](https://code.tutsplus.com/)
+* [Smashing Magazine](https://www.smashingmagazine.com/)
+* [WebAppers](http://www.webappers.com/)
+* [Woorkup](https://woorkup.com/)
+* [Ajaxian](http://ajaxian.com/)
 
 ## Types of Meet Ups
-* []()
-* []()
-* []()
-* []()
+* [Women Who Code - Ruby Tuesdays](https://www.meetup.com/Women-Who-Code-SF/events/239188369/)
+* [Code for America - Civic Hack Night](https://www.meetup.com/sftech4good/events/241389896/)
+* [Meetup](https://www.meetup.com/)
+* [Eventbrite](https://www.eventbrite.com/)
 
 
 ## Job Posting Sites
-* [Angel List] (https://angel.co/) (great for growing startup personas)
+* [Angel List](https://angel.co/) (great for growing startup personas)
 * [Indeed](http://www.indeed.com/) is great to get the lay of the land and see who's hiring 
-* [YCombinator Jobs] (https://news.ycombinator.com/jobs) 
-* [Glassdoor] (https://www.glassdoor.com/index.htm)
-* [Linkup] (http://www.linkup.com/results.php?q=%22machine+learning%22)
+* [YCombinator Jobs](https://news.ycombinator.com/jobs) 
+* [Glassdoor](https://www.glassdoor.com/index.htm)
+* [Linkup](http://www.linkup.com/results.php?q=%22machine+learning%22)
+
+
 
 
 ## Homework
-Homework due next Monday at 6 pm [Reflect, Research + Network] (https://docs.google.com/forms/d/e/1FAIpQLSdHekNhnztQCpufTBDFUA3S6yeOrPQuJu1Hd-1rjrQ06N3Mow/viewform). By completing the worksheet you have submitted your homework this week.
+Homework due next Tuesday at 6 pm NETWORK, [WORK, WORK, WORK, WORK](https://www.youtube.com/watch?v=HL1UzIK-flA)
+* Email [Mercedes](mailto:mjenkins@ga.co) 2 events you are planning on going to in the next three weeks! 
+
 
