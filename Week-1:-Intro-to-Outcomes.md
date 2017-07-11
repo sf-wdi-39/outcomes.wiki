@@ -40,7 +40,7 @@ Our vision is put into action through programs and activities that foster profes
 * Portfolio (with two projects)
 
 ## Homework
-Homework due Monday, July 10th at 6 pm [Vision Statment + Strengths/Blindspots + Growth Mindset Video] (https://docs.google.com/forms/d/e/1FAIpQLSds9YMAKzTsqrd5O1CPAtsnRWW9bRSWhBs3FBZYym4ABxgS2g/viewform). By completing the worksheet you have submitted your homework this week.
+Homework due Monday, July 10th at 6 pm [Vision Statment + Strengths/Blindspots + Growth Mindset Video](https://docs.google.com/forms/d/e/1FAIpQLSds9YMAKzTsqrd5O1CPAtsnRWW9bRSWhBs3FBZYym4ABxgS2g/viewform). By completing the worksheet you have submitted your homework this week.
 
 
 
