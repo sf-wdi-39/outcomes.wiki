@@ -14,11 +14,14 @@
 
 * Networking 
 
-[Web Developer Roadmap](https://github.com/kamranahmedse/developer-roadmap)
+## Resources
+* [SF Job Search Resources](https://docs.google.com/document/d/1dllfOWUd34cL3Q2Qxy2RCGdabWNivziF3eJA4CzoQCA/edit#heading=h.n5ah7g4ece81)
 
-You can access the deck for this presentation [here](https://drive.google.com/drive/u/0/folders/0B0064c2S1aVMaHdFUDYteTQxMzQ) 
+* [Web Developer Roadmap](https://github.com/kamranahmedse/developer-roadmap)
 
-You can access all the resources specific to this lesson [here](https://drive.google.com/drive/u/0/folders/0B0064c2S1aVMcUhMU09XYUh6aGM)
+* You can access the deck for this presentation [here](https://drive.google.com/drive/u/0/folders/0B0064c2S1aVMaHdFUDYteTQxMzQ) 
+
+* You can access all the resources specific to this lesson [here](https://drive.google.com/drive/u/0/folders/0B0064c2S1aVMcUhMU09XYUh6aGM)
 
 ## Podcasts/Blogs to Check Out
 * [How I Built This](http://www.npr.org/podcasts/510313/how-i-built-this)
