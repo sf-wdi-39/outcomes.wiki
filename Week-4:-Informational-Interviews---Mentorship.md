@@ -17,9 +17,8 @@
 
 ## Resources: 
 
-* [You can access the deck for this presentation here](https://drive.google.com/drive/u/0/folders/0B0064c2S1aVMTEhRVndHZC1peHM) -
+* [You can access the deck for this presentation here](https://drive.google.com/drive/u/0/folders/0B0064c2S1aVMaHdFUDYteTQxMzQ) -
  there is a slide dedicated to mentor resources 
-* [LA Deck Here](https://drive.google.com/drive/folders/0B2TA2w6EftvNSENRRVFRUnk0QXc)
 
 ## Homework
-Homework due next Monday: [Fill out this form](https://docs.google.com/forms/d/e/1FAIpQLSc5QpGwjaK_2WrH_o_4bShsPQGfAlUoiKKHVGPQs6__NrDB-A/viewform) and let us know - which 2 people (data scientist/analyst, designer, web dev) did you reach out to and what did your outreach emails look like!
+Homework due next Tuesday: [Fill out this form](https://docs.google.com/forms/d/e/1FAIpQLSeqfPcGIKY-vxbI2llONByTXPU0QWPEWs5SAEQ7bqjZr59VQA/viewform) and let us know - which 2 people (data scientist/analyst, designer, web dev) did you reach out to and what did your outreach emails look like!
