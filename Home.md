@@ -15,9 +15,9 @@
 #### [Week 1: WDI Outcomes Intro](https://github.com/sf-wdi-39/outcomes/wiki/Week-1:-Intro-to-Outcomes)
 #### Week 2: No Programming due to 4th of July
 #### [Week 3: Job Search Foundations + Market Landscape](https://github.com/sf-wdi-39/outcomes/wiki/Week-3:-Job-Search-Foundations-Market-Landscape)
-<!--- 
-
 #### [Week 4: Info Interviews + Mentorships](https://github.com/sf-wdi-39/outcomes/wiki/Week-4:-Informational-Interviews---Mentorship)
+
+<!--- 
 #### [Week 5: LinkedIn + Resumes](https://github.com/sf-wdi-39/outcomes/wiki/Week-5:-LinkedIn-and-Resumes)
 #### [Week 6: Catch Your Breath](https://github.com/sf-wdi-39/outcomes/wiki/Week-6:-Catch-Your-Breath)
 #### [Week 7: The Presentation Layer](https://github.com/sf-wdi-39/outcomes/wiki/Week-7:-The-Presentation-Layer)
