@@ -17,8 +17,8 @@
 #### [Week 3: Job Search Foundations + Market Landscape](https://github.com/sf-wdi-39/outcomes/wiki/Week-3:-Job-Search-Foundations-Market-Landscape)
 #### [Week 4: Info Interviews + Mentorships](https://github.com/sf-wdi-39/outcomes/wiki/Week-4:-Informational-Interviews---Mentorship)
 
-<!--- 
 #### [Week 5: LinkedIn + Resumes](https://github.com/sf-wdi-39/outcomes/wiki/Week-5:-LinkedIn-and-Resumes)
+<!--- 
 #### [Week 6: Catch Your Breath](https://github.com/sf-wdi-39/outcomes/wiki/Week-6:-Catch-Your-Breath)
 #### [Week 7: The Presentation Layer](https://github.com/sf-wdi-39/outcomes/wiki/Week-7:-The-Presentation-Layer)
 #### [Week 8: Behavioral Interviewing](https://github.com/sf-wdi-39/outcomes/wiki/Week-8:-Behavioral-Interview-Tips)
